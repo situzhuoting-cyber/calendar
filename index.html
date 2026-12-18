@@ -4,10 +4,106 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>December Christmas Calendar</title>
+	<style>
+		body {
+			margin: 0;
+			font-family: Georgia, "Times New Roman", serif;
+			background: linear-gradient(135deg, #f8f1df, #dce8dc);
+			color: #173d32;
+		}
+
+		.calendar-page {
+			max-width: 1100px;
+			margin: 32px auto;
+			padding: 24px;
+		}
+
+		h1 {
+			text-align: center;
+			margin: 0 0 20px;
+			color: #b51f2e;
+			letter-spacing: 1px;
+		}
+
+		table {
+			width: 100%;
+			border-collapse: separate;
+			border-spacing: 8px;
+			border: 0;
+		}
+
+		th {
+			padding: 12px 6px;
+			background: #1f6b4f;
+			color: #fff;
+			border-radius: 8px;
+			text-transform: uppercase;
+			font-size: 0.85rem;
+		}
+
+		thead tr:first-child th {
+			background: #b51f2e;
+			font-size: 1.35rem;
+		}
+
+		td {
+			min-width: 100px;
+			height: 130px;
+			padding: 10px;
+			vertical-align: top;
+			text-align: center;
+			background: rgba(255, 255, 255, 0.92);
+			border: 2px solid #d5c49a;
+			border-radius: 12px;
+			box-shadow: 0 4px 12px rgba(23, 61, 50, 0.12);
+			font-size: 1.15rem;
+			font-weight: bold;
+		}
+
+		td img {
+			display: block;
+			width: 90px;
+			height: 60px;
+			margin: 12px auto 0;
+			object-fit: contain;
+			border-radius: 8px;
+			transition: transform 180ms ease, box-shadow 180ms ease;
+		}
+
+		td a {
+			color: inherit;
+			text-decoration: none;
+		}
+
+		td a:hover img,
+		td a:focus img {
+			transform: scale(1.08) rotate(-1deg);
+			box-shadow: 0 6px 14px rgba(181, 31, 46, 0.28);
+		}
+
+		td.special-day {
+			background: linear-gradient(145deg, #fff8df, #f2d7a1);
+			border: 3px solid #c59b32;
+		}
+
+		td.christmas {
+			background: linear-gradient(145deg, #dcf1df, #fff8df);
+			border: 3px solid #b51f2e;
+		}
+
+		.special-label {
+			display: block;
+			margin-top: 6px;
+			color: #b51f2e;
+			font-size: 0.72rem;
+			line-height: 1.1;
+		}
+	</style>
 </head>
 <body>
+	<main class="calendar-page">
 	<h1>December Christmas Calendar</h1>
-	<table border="1" cellpadding="8">
+	<table>
 		<thead>
 			<tr><th colspan="7">December 2026</th></tr>
 			<tr>
@@ -44,22 +140,48 @@
 			</tr>
 			<tr>
 				<td>20<br><img src="6.svg" alt="December 20 sticker" width="90" height="60"></td>
-				<td>21<br><img src="5.svg" alt="December 21 sticker" width="90" height="60"></td>
+				<td id="winter-solstice" class="special-day">
+					<a href="https://en.wikipedia.org/wiki/Winter_solstice" target="_blank" rel="noopener noreferrer">
+						21<br><img src="5.svg" alt="Winter Solstice sticker" width="90" height="60">
+						<span class="special-label">Winter Solstice</span>
+					</a>
+				</td>
 				<td>22<br><img src="2.svg" alt="December 22 sticker" width="90" height="60"></td>
 				<td>23<br><img src="7.svg" alt="December 23 sticker" width="90" height="60"></td>
-				<td>24<br><img src="4.svg" alt="December 24 sticker" width="90" height="60"></td>
-				<td>25<br><img src="1.svg" alt="Christmas Day sticker" width="90" height="60"></td>
-				<td>26<br><img src="3.svg" alt="December 26 sticker" width="90" height="60"></td>
+				<td id="christmas-eve" class="special-day">
+					<a href="https://en.wikipedia.org/wiki/Christmas_Eve" target="_blank" rel="noopener noreferrer">
+						24<br><img src="4.svg" alt="Christmas Eve sticker" width="90" height="60">
+						<span class="special-label">Christmas Eve</span>
+					</a>
+				</td>
+				<td id="christmas" class="christmas">
+					<a href="https://en.wikipedia.org/wiki/Christmas" target="_blank" rel="noopener noreferrer">
+						25<br><img src="1.svg" alt="Christmas Day sticker" width="90" height="60">
+						<span class="special-label">Christmas Day</span>
+					</a>
+				</td>
+				<td id="kwanzaa" class="special-day">
+					<a href="https://en.wikipedia.org/wiki/Kwanzaa" target="_blank" rel="noopener noreferrer">
+						26<br><img src="3.svg" alt="Kwanzaa sticker" width="90" height="60">
+						<span class="special-label">Kwanzaa begins</span>
+					</a>
+				</td>
 			</tr>
 			<tr>
 				<td>27<br><img src="2.svg" alt="December 27 sticker" width="90" height="60"></td>
 				<td>28<br><img src="4.svg" alt="December 28 sticker" width="90" height="60"></td>
 				<td>29<br><img src="6.svg" alt="December 29 sticker" width="90" height="60"></td>
 				<td>30<br><img src="3.svg" alt="December 30 sticker" width="90" height="60"></td>
-				<td>31<br><img src="5.svg" alt="December 31 sticker" width="90" height="60"></td>
+				<td id="new-years-eve" class="special-day">
+					<a href="https://en.wikipedia.org/wiki/New_Year%27s_Eve" target="_blank" rel="noopener noreferrer">
+						31<br><img src="5.svg" alt="New Year's Eve sticker" width="90" height="60">
+						<span class="special-label">New Year's Eve</span>
+					</a>
+				</td>
 				<td></td><td></td>
 			</tr>
 		</tbody>
 	</table>
+	</main>
 </body>
 </html>
